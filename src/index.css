@@ -1,0 +1,637 @@
+/* Keep original template styles intact - only add custom overrides below */
+
+html, body, #root, .wrapper, .main-container {
+    overflow-x: hidden !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: auto !important;
+    min-height: 100% !important;
+    position: relative;
+    top: 0 !important;
+}
+
+/* Force zero gap for header */
+.header--section,
+header.header--section {
+    top: 0 !important;
+    margin: 0 !important;
+    padding-top: 20px; /* Base padding */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* Hide any potential template top bars that might cause white space */
+.topbar,
+.top-bar,
+.header--topbar,
+.header-top,
+.top-header {
+    display: none !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Remove any potential top white bar or background before scrolling */
+.navbar, 
+.navbar-header,
+.header--section .container,
+.header--section .container-fluid {
+    background-color: transparent;
+    background: transparent;
+    border: none !important;
+    box-shadow: none !important;
+    margin-top: 0 !important;
+    padding-top: 10px !important;
+    top: 0 !important;
+}
+
+/* Remove mobile header white space */
+@media (max-width: 767px) {
+    body, html {
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+        overflow-x: hidden; /* Prevent horizontal scroll if any element overflows */
+    }
+    
+    * {
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+    }
+
+    .header--section {
+        padding-top: 0 !important;
+        margin-top: 0 !important;
+        top: 0 !important;
+    }
+    
+    .header--navbar {
+        padding-top: 0 !important;
+        margin-top: 0 !important;
+        top: 0 !important;
+    }
+    
+    .navbar {
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+        top: 0 !important;
+    }
+    
+    .container,
+    .row,
+    .col-md-9 {
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+    }
+}
+
+
+/* Force header top spacing */
+.header--section {
+    padding-top: 60px !important;
+}
+
+body.isScrolling .header--section {
+    padding-top: 5px !important;
+}
+
+
+
+/* Fix button text alignment across website */
+.btn, .main-btn, .main-btn-alt, button, input[type="button"], input[type="submit"] {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    vertical-align: middle !important;
+    padding: 16px 30px !important;
+    line-height: 1 !important;
+    height: auto !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+    position: relative !important;
+    top: 0 !important;
+}
+
+/* Force button text centering */
+.btn span, .main-btn span, .main-btn-alt span, button span {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+    height: 100% !important;
+    vertical-align: middle !important;
+    position: relative !important;
+    top: 0 !important;
+}
+
+/* Fix button icon alignment */
+.btn i, .main-btn i, .main-btn-alt i, button i {
+    margin-left: 8px;
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle !important;
+}
+
+/* Remove default button margins and paddings */
+.btn, .main-btn, .main-btn-alt {
+    margin: 0 !important;
+    padding: 16px 30px !important;
+}
+
+/* Force all button content to center */
+.btn *, .main-btn *, .main-btn-alt *, button * {
+    vertical-align: middle !important;
+    align-items: center !important;
+    display: flex !important;
+}
+
+/* Specific fix for text inside buttons */
+.btn .text, .main-btn .text, .main-btn-alt .text, button .text {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    line-height: 1 !important;
+}
+
+/* Mobile toggler - show only on mobile */
+.mobile-toggler-wrap {
+    display: none;
+}
+
+/* Mobile navigation z-index fix */
+@media (max-width: 991px) {
+    .header--navbar {
+        z-index: 1000 !important;
+        position: relative !important;
+    }
+    
+    .navbar-collapse {
+        background-color: #000 !important;
+        z-index: 999 !important;
+        position: relative !important;
+    }
+    
+    /* Mobile menu overlay fix */
+    .header--section {
+        z-index: 9999 !important;
+    }
+    
+    /* Ensure mobile menu is on top */
+    .navbar-nav {
+        z-index: 1001 !important;
+        position: relative !important;
+    }
+}
+
+/* Mobile header white background */
+@media (max-width: 991px) {
+    .header--section {
+        background-color: white !important;
+        border-bottom: 1px solid rgba(0,0,0,0.1) !important;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1) !important;
+        padding-top: 15px !important;
+        padding-bottom: 0 !important; /* Removed bottom padding */
+    }
+    
+    .header--navbar {
+        background-color: white !important;
+    }
+    
+    .navbar {
+        background-color: white !important;
+    }
+    
+    /* Make logo black for mobile */
+    .header--logo img {
+        filter: brightness(0) !important;
+    }
+    
+    /* Make hamburger menu black */
+    .visible-xs.visible-sm span {
+        background-color: #000 !important;
+    }
+}
+
+@media (max-width: 991px) {
+    .mobile-toggler-wrap {
+        display: block;
+    }
+    .desktop-nav {
+        display: none !important;
+    }
+    /* Fix Bootstrap visible-xs/sm forcing display:block and breaking the ≡ look */
+    .visible-xs.visible-sm {
+        display: flex !important;
+    }
+}
+
+
+/* ===== REDUCE WHITE SPACE ON MOBILE ===== */
+@media (max-width: 767px) {
+    /* Reduce all large top/bottom paddings on mobile */
+    .pt--200, .pt--190, .pt--180, .pt--160, .pt--140, .pt--130 { padding-top: 60px !important; }
+    .pt--120, .pt--110, .pt--100, .pt--90, .pt--80           { padding-top: 40px !important; }
+    .pt--70, .pt--60                                           { padding-top: 30px !important; }
+
+    .pb--200, .pb--190, .pb--180, .pb--160, .pb--140, .pb--130 { padding-bottom: 60px !important; }
+    .pb--120, .pb--110, .pb--100, .pb--90, .pb--80             { padding-bottom: 40px !important; }
+    .pb--70, .pb--60                                            { padding-bottom: 30px !important; }
+
+    /* Reduce large margins on mobile */
+    .mt--180, .mt--160, .mt--130, .mt--100 { margin-top: 40px !important; }
+    .mb--180, .mb--160, .mb--130, .mb--100 { margin-bottom: 40px !important; }
+
+    /* Reduce section spacing */
+    section, .section {
+        padding-top: 40px !important;
+        padding-bottom: 40px !important;
+    }
+}
+
+
+
+.banner--section {
+    min-height: 100vh !important;
+}
+
+.banner--section .banner--item {
+    min-height: 100vh !important;
+}
+
+.banner--section .vc--parent {
+    min-height: 100vh !important;
+}
+
+/* Ensure fixed header doesn't overlap content unfairly on mobile */
+.header--section {
+    position: fixed !important;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    transition: all 0.4s ease;
+    background-color: transparent;
+}
+
+.header--nav-links > li > a {
+    color: white !important;
+    transition: color 0.4s ease;
+}
+
+.navbar-toggle .icon-bar {
+    background-color: white !important;
+}
+
+.navbar-toggle {
+    border-color: rgba(255,255,255,0.2) !important;
+}
+
+/* Background color WHITE when scrolling */
+body.isScrolling .header--section {
+    background-color: white !important;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Nav links color BLACK when scrolling */
+body.isScrolling .header--nav-links > li > a {
+    color: black !important;
+}
+
+/* Logo BLACK when scrolling */
+body.isScrolling .header--logo img {
+    filter: brightness(0) !important;
+}
+
+/* Mobile toggle BLACK when scrolling */
+body.isScrolling .navbar-toggle {
+    border-color: rgba(0,0,0,0.2) !important;
+}
+body.isScrolling .navbar-toggle .icon-bar {
+    background-color: black !important;
+}
+
+/* Typography Utilities */
+.font-playball {
+    font-family: 'Playball', cursive !important;
+}
+.font-lobster {
+    font-family: 'Lobster', cursive !important;
+}
+.font-script {
+    font-family: 'Aguafina Script', cursive !important;
+}
+
+.text-primary.font-playball {
+    color: #deab3a !important;
+}
+
+/* Signature Section Glossy Styles */
+.signature-card {
+    position: relative;
+    border-radius: 40px !important;
+    overflow: hidden;
+    height: 500px;
+    box-shadow: 0 40px 80px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease;
+}
+
+.signature-card:hover {
+    transform: translateY(-15px);
+}
+
+.signature-glass {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    height: 60%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.signature-badge {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    background: rgba(0,0,0,0.6);
+    border-radius: 100px;
+    padding: 8px 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.signature-number {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    font-size: 60px;
+    font-weight: 900;
+    opacity: 0.15;
+    color: #fff;
+    font-style: italic;
+}
+
+.signature-bottom {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 5;
+}
+
+/* Page titles inner spacing */
+.page--header {
+    margin-top: 0;
+}
+
+/* ============================================================
+    MOBILE RESPONSIVE OVERRIDES (HOMEPAGE)
+   ============================================================ */
+@media (max-width: 767px) {
+    /* Banner Responsiveness */
+    .banner--content {
+        padding-top: 120px !important;
+        padding-bottom: 60px !important;
+        text-align: center !important;
+    }
+    
+    .banner--title h1 {
+        font-size: 32px !important;
+        line-height: 1.2 !important;
+    }
+
+    .banner--content p {
+        font-size: 15px !important;
+        margin: 0 auto !important;
+        text-align: center !important;
+    }
+
+    /* Hide the line before description on mobile */
+    .banner--content div[style*="width: 3px"] {
+        display: none !important;
+    }
+
+    .banner--action {
+        justify-content: center !important;
+        gap: 15px !important;
+    }
+
+    .banner--action .btn {
+        padding: 12px 30px !important;
+        width: 100% !important;
+    }
+
+    /* Editorial Grid Fixes */
+    .editorial-row-card {
+        margin-top: 0 !important;
+        margin-bottom: 40px !important;
+    }
+
+    .editorial-label {
+        padding: 25px 20px !important;
+    }
+
+    .editorial-label h3 {
+        font-size: 20px !important;
+    }
+
+    /* Section Title Responsiveness */
+    h2[style*="fontSize: clamp"] {
+        font-size: 28px !important;
+        line-height: 1.1 !important;
+    }
+
+    /* About Collage (Center column padding) */
+    .about-studio-intro .col-md-6 {
+        padding: 30px 15px !important;
+    }
+
+    .about-studio-intro h2 {
+        font-size: 26px !important;
+    }
+
+    /* General section padding reduction for mobile */
+    .section, section {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+    }
+
+    /* Logo Responsiveness */
+    .header--logo img {
+        height: 55px !important;
+        width: auto !important;
+    }
+    body.isScrolling .header--logo img {
+        height: 50px !important;
+    }
+
+    /* Counter / Stats */
+    .section[data-bg-img*="counter-img"] h2 {
+        font-size: 38px !important;
+    }
+    .section[data-bg-img*="counter-img"] p {
+        font-size: 11px !important;
+        letter-spacing: 1px !important;
+    }
+
+    /* Why Choose Us Section */
+    section[style*="padding: 140px 0"] {
+        padding: 60px 0 !important;
+    }
+    
+    section[style*="padding: 140px 0"] h2 {
+        font-size: 32px !important;
+        line-height: 1.1 !important;
+    }
+
+    /* Feature items in Why Choose Us */
+    div[style*="padding: 22px 0"] {
+        padding: 15px 0 !important;
+    }
+    div[style*="padding: 22px 0"] h4 {
+        font-size: 13px !important;
+    }
+
+    /* Slide Huge Numbers (Background) */
+    .slide-bg-num {
+        font-size: 150px !important;
+        top: 25% !important;
+        right: 10% !important;
+        opacity: 0.1 !important;
+    }
+
+    /* Banner Content Alignment */
+    .banner--content {
+        padding-top: 100px !important;
+        padding-bottom: 50px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    .banner--title h1 {
+        font-size: 30px !important;
+        line-height: 1.1 !important;
+        margin-bottom: 20px !important;
+        text-align: center !important;
+    }
+
+    .banner--content p {
+        font-size: 14px !important;
+        line-height: 1.6 !important;
+        padding: 0 10px !important;
+    }
+
+    /* Feature Badges in Banner */
+    div[style*="inline-flex"][style*="background: rgba(225,169,30,0.1)"] {
+        margin-bottom: 20px !important;
+        padding: 4px 15px !important;
+    }
+
+    /* Editorial Section Adjustments */
+    .editorial-row-card {
+        margin-bottom: 30px !important;
+    }
+    
+    .editorial-label {
+        padding: 20px !important;
+        bottom: 30px !important;
+    }
+
+    .editorial-label h3 {
+        font-size: 18px !important;
+        margin-bottom: 5px !important;
+    }
+
+}
+
+
+
+
+
+/* ==========================================================================
+   HEADER SCROLL STYLES (Solid White Fix)
+   ========================================================================== */
+
+/* 1. Force white background when scrolled class is active */
+header.header--section.scrolled-active,
+body.isScrolling header.header--section {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1) !important;
+    padding: 10px 0 !important;
+}
+
+/* 2. Force navigation links to turn black for readability on white bg */
+header.scrolled-active .nav-link-item,
+body.isScrolling header .nav-link-item,
+header.header--section.scrolled-active a,
+body.isScrolling .header--section a {
+    color: #111111 !important;
+}
+
+/* 3. Ensure the logo is visible on white background (make it black) */
+header.header--section.scrolled-active .header--logo img,
+body.isScrolling .header--section .header--logo img {
+    filter: brightness(0) invert(0) !important;
+}
+
+/* 4. Ensure transparency when NOT scrolled at the top of the page */
+header.header--section:not(.scrolled-active) {
+    background-color: transparent;
+    box-shadow: none;
+}
+
+/* Service Dropdown Styling */
+.service-dropdown {
+    background: #ffffff !important;
+}
+
+body:not(.isScrolling) .service-dropdown {
+    background: rgba(15, 15, 15, 0.98) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.dropdown-item-link {
+    color: #111111 !important;
+    padding: 12px 25px !important;
+    display: block !important;
+    text-decoration: none !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    transition: all 0.3s ease !important;
+}
+
+body:not(.isScrolling) .dropdown-item-link {
+    color: #ffffff !important;
+}
+
+.dropdown-item-link:hover {
+    background: rgba(225, 169, 30, 0.1) !important;
+    color: #e1a91e !important;
+    padding-left: 30px !important;
+}

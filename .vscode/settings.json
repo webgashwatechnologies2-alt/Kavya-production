@@ -1,0 +1,11 @@
+{
+  "javascript.implicitProjectConfig.checkJs": false,
+  "javascript.validate.enable": false,
+  "typescript.checkJs": false,
+  "typescript.validate.enable": false,
+  "typescript.preferences.includePackageJsonAutoImports": "off",
+  "typescript.suggest.autoImports": false,
+  "typescript.suggest.completeFunctionCalls": false,
+  "typescript.tsserver.maxTsServerMemory": 4096,
+  "typescript.tsserver.experimental.enableProjectDiagnostics": false
+}
